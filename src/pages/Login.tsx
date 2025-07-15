@@ -184,6 +184,8 @@ const Login: React.FC = () => {
               </MuiLink>
             </Typography>
           </Box>
+          <br />
+        <p>Important : Visualisation sur ordinateur recommandé !</p>
         </Paper>
       </Box>
 

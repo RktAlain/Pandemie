@@ -14,6 +14,7 @@ import {
 import { Link, useNavigate } from "react-router-dom";
 import { Activity, LogIn, UserPlus } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
+import { color } from "framer-motion";
 
 const Login: React.FC = () => {
   const [email, setEmail] = useState("");
@@ -169,6 +170,7 @@ const Login: React.FC = () => {
                 </>
               )}
             </Button>
+            <p>N.B. : Il s’agit d’une application de test. Vous pouvez saisir n’importe quelle adresse et n’importe quel mot de passe.</p>
           </Box>
 
           <Box sx={{ mt: 3, textAlign: "center" }}>
@@ -185,7 +187,7 @@ const Login: React.FC = () => {
             </Typography>
           </Box>
           <br />
-        <p>Important : Visualisation sur ordinateur recommandé !</p>
+          <p style={{ color: 'red' }}>⚠️Important : Pour un affichage correct, privilégiez la visualisation sur ordinateur.</p>
         </Paper>
       </Box>
 
